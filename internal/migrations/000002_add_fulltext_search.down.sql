@@ -9,6 +9,3 @@ DROP INDEX IF EXISTS idx_meetings_search_vector;
 
 -- Удаляем столбец
 ALTER TABLE meetings DROP COLUMN IF EXISTS search_vector;
-
--- Отключаем расширение (опционально)
--- DROP EXTENSION IF EXISTS pg_trgm;
